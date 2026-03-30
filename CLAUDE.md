@@ -14,11 +14,13 @@
 - console.log 대신 별도 logger 모듈 사용
 
 ## 디렉토리 구조
+```
 src/
   ├── api/        # Express 라우트
   ├── models/     # 데이터 모델
   ├── services/   # 비즈니스 로직
   └── utils/      # 유틸리티 함수
+```
 
 ## 빌드 & 테스트
 - 서버 시작: npm run dev
